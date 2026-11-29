@@ -112,7 +112,7 @@ A \cup B = \{x \mid x \in A \text{ или } x \in B\}
 
 **Пример:** $`A \cup B = \{1, 2, 3, 4, 5, 6, 7\}`$ (общите елементи 4 и 5 се записват само веднъж).
 
-![[/attachments/A_B_Union.png]]
+![A_B_Union.png](attachments/A_B_Union.png)
 
 ### 3.2 Сечение ($A \cap B$)
 
@@ -124,7 +124,7 @@ A \cap B = \{x \mid x \in A \text{ и } x \in B\}
 
 **Пример:** $`A \cap B = \{4, 5\}`$.
 
-![[/attachments/A_B_Intersection.png]]
+![A_B_Intersection.png](attachments/A_B_Intersection.png)
 
 Ако $A \cap B = \emptyset$, множествата са дизюнктни (виж 2.3).
 
@@ -140,7 +140,7 @@ A \setminus B = \{x \mid x \in A \text{ и } x \notin B\}
 
 > **Важно:** разликата **не е комутативна** – по общо правило $A \setminus B \neq B \setminus A$, за разлика от обединението и сечението.
 
-![[/attachments/A_B_Difference.png]]
+![A_B_Difference.png](attachments/A_B_Difference.png)
 
 ### 3.4 Симетрична разлика ($A \triangle B$)
 
@@ -150,7 +150,7 @@ $$A \triangle B = (A \setminus B) \cup (B \setminus A) = (A \cup B) \setminus (A
 
 **Пример:** $`A \triangle B = \{1, 2, 3\} \cup \{6, 7\} = \{1, 2, 3, 6, 7\}`$.
 
-![[/attachments/A_B_Symmetric_Difference.png]]
+![A_B_Symmetric_Difference.png](attachments/A_B_Symmetric_Difference.png)
 
 ### 3.5 Допълнение ($\overline{A}$ или $A^c$)
 
